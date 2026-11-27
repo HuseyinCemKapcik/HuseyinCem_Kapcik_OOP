@@ -102,7 +102,6 @@ public class Program
             return;
         }
 
-        // They hit each other until one is down
         while (first.IsAlive() && second.IsAlive())
         {
             first.Attack(second);
